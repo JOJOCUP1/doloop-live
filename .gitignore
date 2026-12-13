@@ -1,0 +1,17 @@
+
+# Local configuration and caches
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.pfx
+*.key
+*.jks
+*.db
+*.sqlite*
+node_modules/
+.venv/
+__pycache__/
+*.log
